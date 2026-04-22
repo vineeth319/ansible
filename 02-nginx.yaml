@@ -1,0 +1,13 @@
+- name: nginx yaml playbook
+  hosts: web
+  become: yes
+  tasks:
+  - name: Install nginx
+    ansible.builtin.package:
+     name: nginx
+     state: present
+  - name: Start service
+    ansible.builtin.service:
+      name: nginx
+      state: started
+
