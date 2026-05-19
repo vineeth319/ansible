@@ -16,4 +16,7 @@
 
 
 
-  
+#   In Ansible recap:
+
+# ok = total successful tasks
+# changed = tasks that changed state
