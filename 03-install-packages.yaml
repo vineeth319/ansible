@@ -1,17 +1,18 @@
 - name: Install packages playbook
   hosts: localhost
+  connection: local
   become: yes
   vars:
-  packages:
-    - git
-    - iptables
-    - nginx
+    packages:
+      - git
+      - iptables
+      - nginx
   tasks:
    - name: Install packages from vars
      ansible.builtin.package:
        name: "{{ item }}"
        state: present
-     loop: "{{ packages}}"
+     loop: "{{ packages }}"
 
 
 
