@@ -1,5 +1,6 @@
 - name: Install packages playbook
   hosts: localhost
+  become: yes
   vars:
   packages:
     - git
